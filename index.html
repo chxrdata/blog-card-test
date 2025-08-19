@@ -1,56 +1,19 @@
-body {
-  background-color: white;
-}
-
-.blog-post-card {
-  background-color: white;
-  border-radius: 10px;
-  width: 55%;
-  max-width: 300px;
-  height: 50%;
-  margin: 50px auto;
-  text-align: center;
-  font-family: sans-serif;
-  box-shadow: 0px 0px 10px 1px rgba(100, 100, 100, 0.3);
-}
-
-.post-img {
-  width: 100%;
-  border-bottom: 2px solid #333333;
-  border-radius: 10px 10px 0px 0px;
-}
-
-.post-content{
-  padding: 10px 20px 30px 20px;
-}
-
-.post-title {
-  color: #333333;
-  margin: 5px
-}
-
-.post-excerpt {
-  color: green;
-  margin: 10px;
-}
-
-.read-more {
-  display: inline-block;
-  color: white;
-  background-color: green;
-  margin: 5px;
-  padding: 8px;
-  border-radius: 5px;
-  text-decoration: none;
-}
-
-.read-more:hover {
-  display: inline-block;
-  color: green;
-  background-color: white;
-  margin: 5px;
-  padding: 8px;
-  outline: 1px solid green;
-  border-radius: 5px;
-  text-decoration: none;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="styles.css" rel="stylesheet">
+    <title>Blog Post Card</title>
+</head>
+<body>
+    <div class="blog-post-card">
+        <img class="post-img" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/OQ_Passion_flower.jpg" alt="purple flower">
+         <div class="post-content">
+             <h2 class="post-title">Passion Vine</h2>
+             <p class="post-excerpt">A native florida plant that hosts multiple butterfly species.</p>
+             <a class="read-more" href="https://www.nccih.nih.gov/health/passionflower#:~:text=Passionflower%20is%20a%20climbing%20vine,been%20used%20as%20a%20sedative.">Read More</a>
+        </div>
+    </div>
+</body>
+</html>
